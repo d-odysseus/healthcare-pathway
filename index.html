@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unified First-Year Healthcare Pathway | Mt. Hood Community College</title>
+    <meta name="description" content="Explore three healthcare career paths at MHCC — Surgical Technology, Respiratory Care, and Physical Therapist Assistant — all starting from the same first-year course sequence.">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="site-header">
+        <h1>Unified First-Year Healthcare Pathway</h1>
+        <p>Mt. Hood Community College</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="nav-links" role="menubar">
+            <a href="#home" class="nav-link active" role="menuitem">Home</a>
+            <a href="#pathway" class="nav-link" role="menuitem">Full Pathway</a>
+            <a href="#programs" class="nav-link" role="menuitem">Programs</a>
+            <a href="#matrix" class="nav-link" role="menuitem">Requirements</a>
+            <a href="#quiz" class="nav-link" role="menuitem">Help Me Decide</a>
+        </div>
+        <div class="nav-actions">
+            <button class="btn-print" onclick="window.print()" aria-label="Print this page">Print</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- ==================== HOME ==================== -->
+        <section id="section-home" class="page-section active" aria-label="Home">
+            <div class="home-hero">
+                <h2>Welcome</h2>
+                <p class="subtitle">A Unified Approach to First-Year Healthcare Education</p>
+            </div>
+
+            <p class="home-intro" id="home-intro"></p>
+
+            <div class="why-matters">
+                <h3>Why This Matters</h3>
+                <p id="why-problem"></p>
+                <p id="why-solution"></p>
+                <ul id="why-benefits"></ul>
+                <p id="why-collaboration" style="margin-top: 1rem; font-style: italic;"></p>
+            </div>
+
+            <div class="cta-grid">
+                <a href="#pathway" class="cta-card" role="button">
+                    <span class="cta-icon" aria-hidden="true">&#128218;</span>
+                    <h3>View Full Pathway</h3>
+                    <p>See all 9 courses organized by term with entry and completion requirements</p>
+                </a>
+                <a href="#programs" class="cta-card" role="button">
+                    <span class="cta-icon" aria-hidden="true">&#127891;</span>
+                    <h3>Explore Programs</h3>
+                    <p>Review requirements, flexibility options, and sequencing for each program</p>
+                </a>
+                <a href="#quiz" class="cta-card" role="button">
+                    <span class="cta-icon" aria-hidden="true">&#129300;</span>
+                    <h3>Student Decision Tool</h3>
+                    <p>An interactive questionnaire advisors can use with students exploring their options</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- ==================== FULL PATHWAY ==================== -->
+        <section id="section-pathway" class="page-section" aria-label="Full Pathway">
+            <h2 class="section-title">Complete First-Year Pathway</h2>
+            <p class="section-subtitle">9 courses across 3 terms — every course counts toward at least one program</p>
+
+            <div class="legend" aria-label="Program color legend">
+                <div class="legend-item st">
+                    <div class="legend-color" aria-hidden="true"></div>
+                    <span>Surgical Technology (ST)</span>
+                </div>
+                <div class="legend-item rc">
+                    <div class="legend-color" aria-hidden="true"></div>
+                    <span>Respiratory Care (RC)</span>
+                </div>
+                <div class="legend-item pta">
+                    <div class="legend-color" aria-hidden="true"></div>
+                    <span>Physical Therapist Assistant (PTA)</span>
+                </div>
+            </div>
+
+            <div class="filter-bar" role="toolbar" aria-label="Filter by program">
+                <button class="filter-btn active" data-filter="all">All Programs</button>
+                <button class="filter-btn" data-filter="ST">Surgical Technology</button>
+                <button class="filter-btn" data-filter="RC">Respiratory Care</button>
+                <button class="filter-btn" data-filter="PTA">Physical Therapist Assistant</button>
+            </div>
+
+            <div class="terms-grid" id="pathway-grid">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- ==================== PROGRAMS OVERVIEW ==================== -->
+        <section id="section-programs" class="page-section" aria-label="Programs Overview">
+            <h2 class="section-title">Choose Your Program</h2>
+            <p class="section-subtitle">All three programs share the same first-year pathway</p>
+            <div class="program-cards" id="program-cards">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- ==================== PROGRAM DETAIL ==================== -->
+        <section id="section-program-detail" class="page-section" aria-label="Program Details">
+            <div id="program-detail-content">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- ==================== REQUIREMENTS MATRIX ==================== -->
+        <section id="section-matrix" class="page-section" aria-label="Requirements Matrix">
+            <h2 class="section-title">Requirements at a Glance</h2>
+            <p class="section-subtitle">How each course maps to each program's entry and completion requirements</p>
+
+            <div class="matrix-legend" aria-label="Matrix legend">
+                <div class="matrix-legend-item">
+                    <span class="matrix-check entry" aria-hidden="true">E</span>
+                    <span>Entry Requirement</span>
+                </div>
+                <div class="matrix-legend-item">
+                    <span class="matrix-check completion" aria-hidden="true">C</span>
+                    <span>Completion Requirement</span>
+                </div>
+                <div class="matrix-legend-item">
+                    <span class="matrix-dash" aria-hidden="true">&mdash;</span>
+                    <span>Not Required</span>
+                </div>
+            </div>
+
+            <!-- Desktop table -->
+            <div class="matrix-wrapper" id="matrix-table-wrapper">
+                <!-- Populated by JS -->
+            </div>
+
+            <!-- Mobile cards -->
+            <div class="matrix-cards" id="matrix-cards">
+                <!-- Populated by JS -->
+            </div>
+
+            <div class="matrix-notes" id="matrix-notes">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- ==================== HELP ME DECIDE ==================== -->
+        <section id="section-quiz" class="page-section" aria-label="Student Decision Tool">
+            <h2 class="section-title">Student Decision Tool</h2>
+            <div class="quiz-container">
+                <p class="quiz-intro">
+                    This 10-question tool is designed for use with students who are exploring the three healthcare pathways. Each question targets a genuine differentiator between the professions &mdash; work environment, patient interaction style, schedule preferences, temperament, and career trajectory. The scored results can help frame an advising conversation. Because all three programs share the same first-year pathway, students do not need to commit early &mdash; this tool simply helps surface which direction may be the most natural fit.
+                </p>
+                <div id="quiz-questions">
+                    <!-- Populated by JS -->
+                </div>
+                <div id="quiz-recommendation" class="recommendation" aria-live="polite">
+                    <h4>Results</h4>
+                    <p id="quiz-result-text"></p>
+                    <p class="reminder">
+                        Because all three programs share the same first-year pathway, students can continue exploring without falling behind. This result is a starting point for conversation, not a binding recommendation.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Course Detail Modal -->
+    <div id="course-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-head">
+                <h3 id="modal-title"></h3>
+                <button class="modal-close" aria-label="Close dialog">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Mt. Hood Community College &mdash; Unified First-Year Healthcare Pathway</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
