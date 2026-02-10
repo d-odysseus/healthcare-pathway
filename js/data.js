@@ -140,7 +140,7 @@ const PROGRAMS = {
         completion: ['MO111', 'BI232', 'BI234', 'PSY201Z', 'BI233', 'COMM111Z'],
         flexibility: [
             'Any college Biology accepted for admission (not just BI 231)',
-            'BI 121/122/123 sequence accepted in place of BI 231/232/233 for completion',
+            'BI 121/122 sequence accepted in place of BI 231/232/233 for completion',
             'WR 115 or placement into WR 121 in last 5 years accepted for admission',
             'COMM 115 or WR 122 accepted in place of COMM 111Z',
             'PSY 101 or PSY 202 accepted in place of PSY 201Z'
